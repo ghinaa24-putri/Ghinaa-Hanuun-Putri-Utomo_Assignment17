@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 101, "name": "Taman Husein", "KECAMATAN": "UJUNGBERUNG" },
+      "geometry": { "type": "Point", "coordinates": [107.6400, -6.9000] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 102, "name": "Kafe Bandung", "KECAMATAN": "SUKAJADI" },
+      "geometry": { "type": "Point", "coordinates": [107.6100, -6.9005] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 103, "name": "Pasar Cikapundung", "KECAMATAN": "LENGKONG" },
+      "geometry": { "type": "Point", "coordinates": [107.6225, -6.9050] }
+    }
+  ]
+}

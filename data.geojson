@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "Monas", "category": "Monument", "value": 100 },
+      "geometry": { "type": "Point", "coordinates": [106.8272, -6.1754] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2, "name": "Istiqlal", "category": "Religius", "value": 80 },
+      "geometry": { "type": "Point", "coordinates": [106.8314, -6.1702] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "Jl. Medan Merdeka", "category": "Jalan" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [106.824, -6.175],
+          [106.832, -6.175]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "Area Monas", "status": "Aktif", "category": "Taman" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.824, -6.177],
+            [106.830, -6.177],
+            [106.830, -6.173],
+            [106.824, -6.173],
+            [106.824, -6.177]
+          ]
+        ]
+      }
+    }
+  ]
+}
